@@ -1,0 +1,6 @@
+{
+  "name": "github-versioning-template",
+  "version": "0.1.0",
+  "description": "Template for automatic semantic versioning via GitHub Actions",
+  "private": true
+}
